@@ -7,12 +7,115 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "Only a handful of institutions can attest to having an inextricable bond between themselves and the American story. Columbia is one of them."
+          },
+          {
+            "type": "text",
+            "value": "Founded in 1754 as King’s College, more than two decades before the signing of the Declaration of Independence in Philadelphia, Columbia’s history has been intertwined with the story of the nation."
+          },
+          {
+            "type": "text",
+            "value": "From Founding Fathers like Alexander Hamilton and John Jay—who both attended Columbia—crafting the ideals that would become essential to the American psyche, toand the Battle of Harlem Heights in 1776—George Washington’s first victory in the Revolutionary War which occurred on what is today the Morningside Heights campus—through slavery, wars, protests, moments of discovery, and more, the University has been at the crossroads of several pivot points of the American experiment."
+          },
+          {
+            "type": "text",
+            "value": "As the United States celebrates 250 years of its independence, Columbia and its affiliates are commemorating the historic milestone by looking back at the past and toward the future through a series of events and exhibits."
+          },
+          {
+            "type": "text",
+            "value": "A new “Spirit of 1976” exhibit in Butler Library, running until August, offers a look back at how Columbia marked America’s bicentennial on a “shoestring budget.” Additionally,"
+          },
+          {
+            "type": "text",
+            "value": "five Columbia affiliates participated in two documentaries that look back at America’s history: “The American Experiment,” featuring Journalism School Dean Jelani Cobb and Knight First Amendment Institute director Jameel Jafeer and “The American Revolution,”a 2025 Ken Burns production along with David Schmidt, and Sarah Botstein, BC ’94."
+          },
+          {
+            "type": "text",
+            "value": "Christopher Brown, professor of history and historical adviser to Burns’ documentary, said that the production “arrives at a time in which people are really thinking about the revolutionary era and reflecting back on what it means and what happened and what it might suggest to us for our own time.”"
+          },
+          {
+            "type": "text",
+            "value": "At Teachers College, one project is exploring the struggle of independence through a 21st-century lens. Founded by Thomas James, professor of history and education, the “Imaging Liberty” project “revisits the widely shared experience of hope that has become a driving force in U.S. history over 250 years of social change”: the Declaration of Independence."
+          },
+          {
+            "type": "text",
+            "value": "Recalling America’s bicentennial, James told Spectator that for the 250th, he wanted to dive deeper into the revolutionary sentiments felt among Americans."
+          },
+          {
+            "type": "text",
+            "value": "“I really felt, both as a historian and as an educator, that I wanted to get deeper into what the people were experiencing,” James said. “And that’s kind of a connection to the present in a way, because they were not just experiencing a war. It was truly a revolution.”"
+          },
+          {
+            "type": "text",
+            "value": "Funded by an August 2024 $210,000 grant titled “1776: Seedtime of American Education” from The Richard J. Lounsbery Foundation, the initiative consists of a podcast titled “To US, From U.S.: A Public Response to the Declaration of Independence,” working papers, and a nine-part, asynchronous microcredential that “invites educators to explore the Declaration not as a relic of the past, but as a living challenge that speaks directly to the questions” of today."
+          },
+          {
+            "type": "text",
+            "value": "Aldo Benros, TC ’27, project associate at Imagining Liberty, spearheaded the production of the initiative’s podcast. He told Spectator that the project stemmed from one question posed by James: “What does the Declaration of Independence mean to you?”"
+          },
+          {
+            "type": "text",
+            "value": "“What would it sound like if we were to have academia in conversation with the general public?” Benros said. “We thought that that approach would be an interesting one because academia and the general public are hardly in reciprocal conversation with each other.”"
+          },
+          {
+            "type": "text",
+            "value": "Katie Jonckheer, TC ’26, project associate and research assistant, oversaw the compilation of the project’s five working papers. She told Spectator that the overarching thesis was how the Declaration of Independence “was a site of learning in more ways than just imagining a new nation. It was also in smaller communities creating new avenues of learning for all different types of people—for youth, for women.”"
+          },
+          {
+            "type": "text",
+            "value": "The papers pull focus away from the battlefield and the halls of power and toward the role of youth and higher education in the founding of America, offering 11 new ways of analyzing the declaration. The microcredential does similar work, moving “beyond the familiar story of Founders and battlefields” to center “the voices, struggles, and aspirations of the many people—across race, gender, and circumstance—who heard the Declaration’s promises and dared to imagine what they might mean for themselves.”"
+          },
+          {
+            "type": "text",
+            "value": "Through all of its components, project leaders hope that Imagining Liberty leaves an indelible mark on the story of America’s 250th anniversary."
+          },
+          {
+            "type": "text",
+            "value": "“I’m hoping that it’s going to really foster deeper civic learning, both among adults and especially among children,” James said, “so that they will begin to visualize themselves as citizens who are part of a larger polity where people do disagree, but they’re capable of using those competencies to make decisions and to make enlightened decisions.”"
+          },
+          {
+            "type": "text",
+            "value": "Project associate Nairy Bzdigian, TC ’26, told Spectator she hopes that the project will find its “right audience,” whereas Jonckheer hopes that a broader audience is able to be galvanized by this project, similar to the way “Hamilton” became a cultural phenomenon."
+          },
+          {
+            "type": "text",
+            "value": "“One of the things that we talked about a lot when we were thinking about how to make this project relevant to kids was ‘Hamilton’ and how much that was able to make people engaged in history and also feel like they're part of it,” Jonckheer said. “That was something we were always talking about, was that this project is meant to make people civically engaged and to imagine something better than what we have right now.”"
+          },
+          {
+            "type": "text",
+            "value": "Looking at America 250, Jonckheer sees a chance to take stock of how far the nation has come. “It’s really amazing what has been accomplished in this time, but there's a lot more to be done,” Jonckheer said."
+          },
+          {
+            "type": "text",
+            "value": "For Benros, the semiquincentennial mark means “constant revision,” and it is an ideal opportunity for individuals to lay the groundwork for the next chapter of American democracy."
+          },
+          {
+            "type": "text",
+            "value": "“It means that we are currently in the 250th draft of the United States, and there’s more drafts to go. There’s more writing to go, there’s more creation to go,” Benros said. “Think of it as an essay that you might write that looks one way when you first started, but then you do more research, you learn more information, and now your essay looks completely different from when you first started.”"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy News Editor Joseph Zuloaga can be contacted at</i><a href=\"mailto:joseph.zuloaga@columbiaspectator.com\"><i> joseph.zuloaga@columbiaspectator.com</i></a><i>. Follow him on X </i><a href=\"https://twitter.com/JosephZuloaga\"><i>@josephzuloaga</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>.</i></b>"
+          }
+        ],
+        "headline": "Columbia commemorates America 250 with 21st-century analysis of founding ideals",
+        "dek": "The University is celebrating through contributions to two documentaries, a bicentennial exhibit, and a Teachers College initiative analyzing the Declaration of Independence.",
+        "date": "July 4, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/joseph-zuloaga/\">Joseph Zuloaga</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/LMYNCYWX2JFZJKH5O6W6IGRV4Q.jpg",
+        "cover_caption": "Zoe Villalobos / Deputy Illustrations Editor",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1tdHGjwFLQ3xSS7RwzmRJfaKGAGvY2HFcMx95I6Fiy_8/edit?usp=sharing"
       }
     }
   }
